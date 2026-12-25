@@ -27,7 +27,7 @@ weeks/week1.js         1. hafta içeriği:  export const week1 = { title, slides
 ## Yeni hafta ekleme
 
 1. `weeks/weekN.js` oluştur → `export const weekN = { title, slides: [ ... ] }`.
-2. `index.html` içindeki `#week-select`'e bir `<option value="weekN">…</option>` ekle.
+2. `weeks/manifest.js`'e bir satır ekle: `{ key: 'weekN', label: '0N · …' }` (menü buradan kurulur).
    (Motor seçili haftayı dinamik `import('../weeks/weekN.js')` ile yükler.)
 
 ## Slayt şeması
